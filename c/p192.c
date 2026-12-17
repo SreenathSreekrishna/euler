@@ -1,5 +1,5 @@
-// //https://projecteuler.net/problem=192
-// //Best Approximations
+//https://projecteuler.net/problem=192
+//Best Approximations
 
 #include <stdio.h>
 #include <math.h>
